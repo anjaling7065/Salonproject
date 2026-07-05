@@ -1,0 +1,6 @@
+{
+  "name": "L'Aura Luxury Salon & Spa",
+  "description": "An exquisite premium Salon & Spa web experience featuring a luxury booking system, interactive portfolio, before/after slider, and an AI Beauty Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

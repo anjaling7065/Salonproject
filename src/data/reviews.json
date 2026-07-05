@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rev-1",
+    "serviceId": "hair-1",
+    "serviceName": "Bespoke Sculpting & Haircut",
+    "clientName": "Genevieve Dubois",
+    "clientEmail": "genevieve@example.com",
+    "rating": 5,
+    "comment": "Rudra is not merely a salon; it is a sacred sanctuary of taste. Elena's hair sculpt was life-changing, and the gold-infused hair spa felt like pure therapy.",
+    "expertId": "exp-1",
+    "expertName": "Elena Rostova",
+    "createdAt": "2026-07-03T18:09:05.108Z"
+  },
+  {
+    "id": "rev-2",
+    "serviceId": "hair-2",
+    "serviceName": "Signature French Balayage",
+    "clientName": "Alexandra Sterling",
+    "clientEmail": "alexandra@example.com",
+    "rating": 5,
+    "comment": "The French Balayage from Marcus is divine. The color growth is incredibly organic, and I get endless compliments in New York and Paris alike.",
+    "expertId": "exp-2",
+    "expertName": "Marcus Vance",
+    "createdAt": "2026-07-03T18:09:05.111Z"
+  },
+  {
+    "id": "rev-3",
+    "serviceId": "skin-1",
+    "serviceName": "Sovereign Cellular Facial",
+    "clientName": "Clara Sinclair",
+    "clientEmail": "clara@example.com",
+    "rating": 5,
+    "comment": "Mei Ling is an absolute wizard. Her cellular micro-current facial carved my cheekbones and completely revived my fatigued, jet-lagged skin.",
+    "expertId": "exp-3",
+    "expertName": "Mei Ling",
+    "createdAt": "2026-07-03T18:09:05.111Z"
+  }
+]
